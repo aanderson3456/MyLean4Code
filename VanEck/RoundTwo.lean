@@ -10,10 +10,40 @@ theorem round2_twos_count_lt_10000 :
   sorry
 }
 
+/-- Check via depth-`10` `VanEckTrie` that all `v ≤ 50` occur before index `670`. -/
+def checkSmall50In670 : Bool :=
+  let t := (fastTwosBlocks 10 67 10 (0, 0, .empty, 0)).2.2.1
+  (List.range 51).all (fun v => (trieGet 10 t v).isSome)
+
+set_option maxRecDepth 100000 in
+lemma checkSmall50In670_true : checkSmall50In670 = true := by {
+  rfl
+}
+
 /-- D2. Partial surjectivity certificate: every `v ≤ 50` appears before index `670`. -/
 theorem round2_small_values_appear :
     ∀ v ≤ 50, ∃ m < 670, vanEckNthTerm m = v := by {
-  sorry
+  have hv0 : ValidTwosState 10 (0, 0, .empty, 0) :=
+    ⟨rfl, fun u _ => trieGet_empty 10 u, rfl⟩
+  have hrun := fastTwosRun_valid 10 (67 * 10) (0, 0, .empty, 0) (by { decide }) hv0
+  rw [← fastTwosBlocks_eq_run] at hrun
+  have h670 : 0 + 67 * 10 = 670 := rfl
+  rw [h670] at hrun
+  have ht := hrun.2.2.1
+  rw [hrun.1] at ht
+  have hall : ∀ x ∈ List.range 51,
+      (trieGet 10 (fastTwosBlocks 10 67 10 (0, 0, .empty, 0)).2.2.1 x).isSome = true :=
+    List.all_eq_true.mp checkSmall50In670_true
+  intro v hv
+  have hisSome := hall v (List.mem_range.mpr (by { omega }))
+  rw [ht v (by { omega })] at hisSome
+  cases hocc : lastOccBefore 670 v with
+  | none =>
+    rw [hocc] at hisSome
+    nomatch hisSome
+  | some m =>
+    have hsp := lastOccBefore_eq_some_spec 670 v m hocc
+    exact ⟨m, hsp.1, hsp.2.1⟩
 }
 
 /-- D3. The only eventually periodic orbit of the Van Eck rule is the constant-`1` tail. -/
