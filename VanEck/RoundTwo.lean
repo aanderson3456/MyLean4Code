@@ -1,13 +1,14 @@
 import InfiniteTwos
 import CollisionLemma
 import ReturnForestFrom
+import Roads.Road01_ZeroCutCertificates
 
 /-! # Pillowfight Round 2 — hard but (believed) doable targets. Replace every `sorry`. -/
 
 /-- D1. Exact count of `2`s below `10000`, kernel-checked (no `native_decide`). -/
 theorem round2_twos_count_lt_10000 :
     ((Finset.range 10000).filter (fun n => vanEckNthTerm n = 2)).card = 105 := by {
-  sorry
+  exact vanEck_twos_and_max_gap_lt_10000.1
 }
 
 /-- Check via depth-`10` `VanEckTrie` that all `v ≤ 50` occur before index `670`. -/
