@@ -1,4 +1,9 @@
-/- Copyright Austin Anderson aided by Gemini 2026 -/
+/-
+Copyright (c) 2026 Austin Anderson. All rights reserved.
+Released under the MIT License as described in the file LICENSE.
+SPDX-License-Identifier: MIT
+Authors: Austin Anderson (aided by Gemini)
+-/
 import VTlean.B
 import VTlean.InsDel
 import VTlean.DelCode

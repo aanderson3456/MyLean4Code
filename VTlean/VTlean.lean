@@ -1,24 +1,66 @@
-/- Copyright Austin Anderson aided by Gemini 2026 -/
+/-
+Copyright (c) 2026 Austin Anderson. All rights reserved.
+Released under the MIT License as described in the file LICENSE.
+SPDX-License-Identifier: MIT
+Authors: Austin Anderson (aided by Gemini)
+-/
+import VTlean.AlbertNoK2Prefix
+import VTlean.AlgebraicFractal
+import VTlean.AllStrataThickRunBounds
 import VTlean.B
 import VTlean.Boolean
 import VTlean.Burnside
+import VTlean.C2Canonical
+import VTlean.C2ReverseObstruction
+import VTlean.CliqueNoGoN9AndPackingCuts
 import VTlean.CombinatorialScratch
 import VTlean.CombinatorialScratch5
+import VTlean.ConflictDFATropical
 import VTlean.Cuculiere
 import VTlean.CuculiereCombinatorial
+import VTlean.D2OrbitQuotient
+import VTlean.DegreeOneNoGoAndCliqueDual
 import VTlean.DelCode
 import VTlean.Domination
 import VTlean.Dream
+import VTlean.DyadicHammingEquidistribution
+import VTlean.EigenFantasyBridge
+import VTlean.EigenRound4Wormholes
+import VTlean.EigenRound5Wormholes
+import VTlean.EigenRound6Wormholes
+import VTlean.ExactRunCountBinomial
 import VTlean.FractalSlice
 import VTlean.Homomorphism
+import VTlean.InductiveSliceStepBounds
 import VTlean.InsDel
+import VTlean.KempeComponentDecomposition
+import VTlean.KernelNullspaceBridge
+import VTlean.KleinianD2Theta
+import VTlean.KulkarniKiyavash
+import VTlean.KulkarniKiyavashClosedForm
 import VTlean.Lemma
+import VTlean.LevenshteinAsymptoticOptimality
+import VTlean.LevenshteinInsertionEquivalence
 import VTlean.MixedChecksum
 import VTlean.Networkx
 import VTlean.NumOsNumIs
 import VTlean.Optimal
 import VTlean.Optimal_VTCode
+import VTlean.PerfectUpperBridge
+import VTlean.PrefixShadowClosure
 import VTlean.Progressive
+import VTlean.QuantitativeAsymptoticRate
+import VTlean.RootDualCertificates
+import VTlean.RootDualN9
+import VTlean.SecondOrderHarmonicBound
+import VTlean.SubwordLaplacianNerve
+import VTlean.SuperShadowKempeInflation
+import VTlean.SuperwordNonHellyCliques
+import VTlean.ThickRunStratumBounds
+import VTlean.TropicalProgressiveBellman
+import VTlean.VT0CosetExtremality
 import VTlean.VTCode
 import VTlean.VTCode_ported
+import VTlean.WalshIsingConservation
+import VTlean.WalshMomentHierarchy
 import VTlean.WeindelHeckelMemento
